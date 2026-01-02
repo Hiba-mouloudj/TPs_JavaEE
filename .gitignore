@@ -1,0 +1,26 @@
+# Eclipse - fichiers de configuration spécifiques à l'IDE
+.project
+.classpath
+.settings/
+
+# Dossiers de compilation Eclipse et Maven
+bin/
+target/
+
+# WildFly / JBoss - fichiers temporaires de déploiement
+*.deployed
+*.failed
+*.undeployed
+*.isdeploying
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# macOS spécifiques
+.DS_Store
+._*
+
+# Autres
+Thumbs.db
